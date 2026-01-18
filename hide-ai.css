@@ -1,0 +1,23 @@
+/* Hide AI Mode tab - injected at document_start to prevent jitter */
+a[href*="udm=50"],
+a[href*="ai_mode"],
+div[data-attrid="AIOverview"],
+div[jsname="N760b"] {
+  display: none !important;
+}
+
+/* Class applied when hiding is enabled */
+html.hide-ai-mode a[href*="udm=50"],
+html.hide-ai-mode a[href*="ai_mode"],
+html.hide-ai-mode div[data-attrid="AIOverview"],
+html.hide-ai-mode div[jsname="N760b"] {
+  display: none !important;
+}
+
+/* When hiding is disabled, show elements */
+html.show-ai-mode a[href*="udm=50"],
+html.show-ai-mode a[href*="ai_mode"],
+html.show-ai-mode div[data-attrid="AIOverview"],
+html.show-ai-mode div[jsname="N760b"] {
+  display: initial !important;
+}
